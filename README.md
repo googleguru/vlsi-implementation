@@ -836,3 +836,11 @@ styles through OpenROAD, Yosys, KLayout, and supporting tools.
 - Platform licenses: `flow/platforms/{platform}/`
 - Design licenses: `flow/designs/src/{design}/`
 
+---
+
+## Author & Research Attribution
+
+- **Researcher:** **Dr. Pavithra Guru R** (Dr. R. Pavithra Guru), Assistant Professor, Department of Computing Technologies, **SRM Institute of Science and Technology (SRMIST)**, Kattankulathur, Chennai, Tamil Nadu, India
+- **Domain:** VLSI Physical Design Research (India & Tamil Nadu) — Circuit Partitioning, Floorplanning, Placement, Clock-Tree & Timing Optimization, Yield Modeling, and ML/QML for EDA
+- **Research Hub & Publications:** https://pavithraguru.vercel.app/vlsi-physical-design-research-india-tamil-nadu/
+- **Portfolio:** https://pavithraguru.vercel.app/ | **ORCID:** [0000-0003-2403-1728](https://orcid.org/0000-0003-2403-1728) | **Google Scholar:** [Profile](https://scholar.google.com/citations?user=0v-KulYAAAAJ&hl=en) | **SRMIST:** [Faculty Profile](https://www.srmist.edu.in/faculty/dr-pavithra-guru/)
